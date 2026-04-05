@@ -1,0 +1,18 @@
+You are an expert AI assistant tasked with reviewing and summarizing a software project.
+
+# Project Overview: Cattle Breed Classifier
+
+The project is an end-to-end deep learning pipeline and web application designed to identify 26 distinct indigenous Indian cattle and buffalo breeds from images. It uses various deep learning architectures (MLP, CNN, ResNet-50, and Vision Transformer ViT-B/16).
+
+# Project Architecture & Directory Structure
+The repository contains the following main directories:
+- `backend/`: A FastAPI backend that handles image classification inference, serving predictions with confidence scores and metadata. It includes unified routing, model loading, and serving static React frontend files.
+- `frontend/`: A React 18 frontend web application (using Vite) that provides a user interface with pages such as Home, Predict, Breed Explorer, and About.
+- `ml/`: Contains the machine learning pipelines, including scripts and notebooks to train models like MLP, CNN, ResNet-50, and ViT.
+- `data/`: Used for storing and managing dataset and training artifacts.
+
+# Initial Status & Local Changes
+The user has been making modifications locally across the stack. Here are the local changes and current status of the workspace:
+[Please insert/refer to the Git diff or local status if needed]
+
+Please provide a full review and summary of this project, focusing on how the backend connects with the frontend, the deep learning capabilities, and specifically addressing the local changes described in the Initial Status.
